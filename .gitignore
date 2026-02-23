@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+*.opendb
+
+# Build folders
+Debug/
+Release/
+External/
+x64/
+x86/
+
+# Windows
+Thumbs.db
